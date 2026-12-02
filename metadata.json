@@ -1,0 +1,11 @@
+{
+  "name": "Emotion Clone AI Agent",
+  "description": "An empathetic AI companion that understands your emotions through text, voice, and facial expressions.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
